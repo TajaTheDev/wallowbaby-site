@@ -14,3 +14,7 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/social/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=31536000, immutable

@@ -24,13 +24,25 @@
     "Cook the egg until completely firm. Runny egg isn't recommended for babies."
   ],
   "allergens": [
-    {"name": "Egg", "note": "Egg is one of the most common food allergens. If it's baby's first time, start with a small amount of plain, well-cooked egg on its own, then wait to see how they do before using this recipe."}
+    {
+      "name": "Egg",
+      "note": "Egg is one of the most common food allergens. If it's baby's first time, start with a small amount of plain, well-cooked egg on its own, then wait to see how they do before using this recipe."
+    }
   ],
   "storage": "Fridge up to 2 days in a sealed container. Warm gently and check it isn't hot in the middle. Freeze cooled strips up to 1 month.",
   "tips": [
     "Swap spinach for finely grated zucchini (squeeze out the water first) or mashed sweet potato.",
     "Once egg is in baby's diet, keep offering it regularly so it stays part of their routine."
   ],
-  "photo": {"file": "spinach-omelet-strips.webp", "alt": "Strips of soft green-flecked omelet on a baby plate", "search": "baby led weaning omelet strips"},
-  "tags": ["egg", "finger food", "allergen introduction", "8 month baby food"]
+  "photo": {
+    "file": "spinach-omelet-strips.webp",
+    "alt": "Toddler in a high chair eating soft green-flecked egg with a parent",
+    "search": "baby led weaning omelet strips"
+  },
+  "tags": [
+    "egg",
+    "finger food",
+    "allergen introduction",
+    "8 month baby food"
+  ]
 }
