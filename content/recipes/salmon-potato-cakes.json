@@ -25,13 +25,25 @@
     "Keep the cakes soft. If the outside crisps hard, break them open and offer the soft inside."
   ],
   "allergens": [
-    {"name": "Fish", "note": "Fish is a common allergen. If salmon is new, offer a small taste of plain cooked salmon first. Salmon is one of the best fish choices for babies because it's low in mercury."}
+    {
+      "name": "Fish",
+      "note": "Fish is a common allergen. If salmon is new, offer a small taste of plain cooked salmon first. Salmon is one of the best fish choices for babies because it's low in mercury."
+    }
   ],
   "storage": "Fridge up to 2 days. Freeze cooked, cooled cakes on a tray, then bag them, up to 1 month. Reheat until hot all the way through, then cool before serving.",
   "tips": [
     "Use leftover cooked salmon from a family dinner, as long as it was cooked without salt or spicy seasoning.",
     "Swap the potato for sweet potato for a sweeter, more colorful cake."
   ],
-  "photo": {"file": "salmon-potato-cakes.webp", "alt": "Small golden salmon and potato cakes on a baby plate", "search": "baby salmon cakes toddler food"},
-  "tags": ["fish", "finger food", "batch cooking", "10 month baby food"]
+  "photo": {
+    "file": "salmon-potato-cakes.webp",
+    "alt": "Golden salmon cake with fresh greens",
+    "search": "baby salmon cakes toddler food"
+  },
+  "tags": [
+    "fish",
+    "finger food",
+    "batch cooking",
+    "10 month baby food"
+  ]
 }

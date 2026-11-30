@@ -27,14 +27,29 @@
     "Cut pancakes into strips or small pieces and skip syrup, which makes pieces stick together."
   ],
   "allergens": [
-    {"name": "Egg", "note": "Make sure egg has been introduced before serving this recipe."},
-    {"name": "Milk (if used)", "note": "Whole cow's milk is fine in food and as a drink from 12 months. Leave it out or use water if your child avoids dairy."}
+    {
+      "name": "Egg",
+      "note": "Make sure egg has been introduced before serving this recipe."
+    },
+    {
+      "name": "Milk (if used)",
+      "note": "Whole cow's milk is fine in food and as a drink from 12 months. Leave it out or use water if your child avoids dairy."
+    }
   ],
   "storage": "Fridge up to 2 days, or freeze with parchment between pancakes up to 1 month. Reheat in a toaster or pan, then cool before serving.",
   "tips": [
     "Oats are naturally gluten-free but are often processed alongside wheat. Choose certified gluten-free oats if your child needs to avoid gluten.",
     "Honey is safe from 12 months, but these don't need it: ripe banana does the sweetening."
   ],
-  "photo": {"file": "banana-oat-pancakes.webp", "alt": "Small banana oat pancakes topped with smashed blueberries", "search": "toddler banana oat pancakes blueberries"},
-  "tags": ["breakfast", "egg", "toddler food", "12 month baby food"]
+  "photo": {
+    "file": "banana-oat-pancakes.webp",
+    "alt": "Fluffy pancakes with berries on a plate",
+    "search": "toddler banana oat pancakes blueberries"
+  },
+  "tags": [
+    "breakfast",
+    "egg",
+    "toddler food",
+    "12 month baby food"
+  ]
 }
