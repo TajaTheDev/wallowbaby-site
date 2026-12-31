@@ -17,6 +17,7 @@ NAV = [
     ("/how-to-use/", "How to use"),
     ("/ingredients/", "Ingredients"),
     ("/recipes/", "Recipes"),
+    ("/blog/", "Blog"),
     ("/faq/", "FAQ"),
     ("/contact/", "Contact"),
 ]
@@ -113,6 +114,7 @@ def footer():
       {LOGO}
       <div class="foot-links">
         <a href="/recipes/">Weaning recipes</a>
+        <a href="/blog/">Blog</a>
         <a href="/starter-guide/">Free starter guide</a>
         <a href="/safety/">Safety</a>
         <a href="/faq/">FAQ</a>

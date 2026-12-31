@@ -40,3 +40,9 @@
 
 ## Free guide
 - [Weaning Recipe Starter Guide](https://wallowbaby.com/starter-guide/): Free printable recipes, texture chart and allergen tracker by email.
+
+## Blog
+<!-- blog:start -->
+- [How to wean from the breast, one feed at a time](https://wallowbaby.com/blog/how-to-wean-one-feed-at-a-time/): A gentle, step-by-step way to wind down nursing: which feed to drop first, what to offer instead, and how to look after your body along the way.
+- [6 easy first foods to try at 6 months](https://wallowbaby.com/blog/6-first-foods-at-6-months/): Starting solids? Here are six simple first foods, how to make each one the right texture, and the safety basics every parent should know.
+<!-- blog:end -->

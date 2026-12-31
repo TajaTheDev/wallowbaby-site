@@ -318,7 +318,7 @@ def hub_page(recipes):
 
 
 STATIC_PAGES = [
-    ("/", "1.0"), ("/recipes/", "0.9"), ("/starter-guide/", "0.8"), ("/how-to-use/", "0.8"), ("/ingredients/", "0.7"),
+    ("/", "1.0"), ("/recipes/", "0.9"), ("/blog/", "0.8"), ("/starter-guide/", "0.8"), ("/how-to-use/", "0.8"), ("/ingredients/", "0.7"),
     ("/safety/", "0.7"), ("/faq/", "0.7"), ("/contact/", "0.5"), ("/privacy/", "0.3"), ("/terms/", "0.3"), ("/disclaimer/", "0.3"),
 ]
 
@@ -327,6 +327,11 @@ def write_sitemap(recipes):
     today = dt.date.today().isoformat()
     rows = [f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>" for p, pr in STATIC_PAGES]
     rows += [f"  <url><loc>{SITE}/recipes/{r['slug']}/</loc><lastmod>{r.get('date', today)}</lastmod><priority>0.7</priority></url>" for r in recipes]
+    try:
+        from blog import load as load_posts
+        rows += [f"  <url><loc>{SITE}/blog/{b['slug']}/</loc><lastmod>{b.get('updated', b['date'])}</lastmod><priority>0.7</priority></url>" for b in load_posts()]
+    except Exception as e:  # blog is optional
+        print("  sitemap: skipped blog posts:", e)
     (PUBLIC / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8")
 
 
