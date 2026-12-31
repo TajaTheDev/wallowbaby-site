@@ -76,7 +76,7 @@ A regular cold pack is an equally reasonable and more convenient alternative.
 
 Peppermint contains menthol, which activates cold-sensitive receptors in your skin and creates a cooling sensation.
 
-This is why peppermint feels refreshing even when it isn't physically cold.
+This is why peppermint feels refreshing even when it isn't physically cold. And applying a cold compress with peppermint oil increases results of lowering inflammation.
 
 Peppermint has traditionally been used by mothers attempting to reduce their milk supply.
 
