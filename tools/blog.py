@@ -15,6 +15,9 @@ header block, then the post in Markdown:
     Your post starts here. ## Headings, - lists, 1. lists, **bold**,
     *italic*, [links](/recipes/) and > quotes all work.
 
+    Put ![photo description](/assets/img/blog/photo.webp) on its own line for a
+    photo inside the post.
+
     Put [[serum]] on its own line to drop in the Wallow serum box, or
     [[guide]] for the free Starter Guide box.
 
@@ -110,6 +113,9 @@ def markdown(md, blocks):
             flush(); continue
         if s in blocks:
             flush(); out.append(blocks[s]); continue
+        im = re.match(r"!\[([^\]]*)\]\(([^)\s]+)\)$", s)
+        if im:
+            flush(); out.append(f'<figure class="post-photo"><img src="{esc(im.group(2))}" width="1200" height="900" loading="lazy" alt="{esc(im.group(1))}"></figure>'); continue
         h = re.match(r"(#{2,3})\s+(.*)", s)
         if h:
             flush(); lvl = len(h.group(1)); out.append(f"<h{lvl}>{inline(h.group(2))}</h{lvl}>"); continue
@@ -215,7 +221,7 @@ def post_page(p, posts):
   <div class="prose post-body">
 {markdown(p['body_md'], blocks())}
     <div class="post-tags">{tags}</div>
-    <p class="post-note">This post is general information, not medical advice. Talk to your pediatrician about your own baby.</p>
+    {'' if re.search(r"medical (advice|diagnosis)", p['body_md'], re.I) else '<p class="post-note">This post is general information, not medical advice. Talk to your pediatrician or doctor about your own situation.</p>'}
   </div>
 </div></section>
 </article>
